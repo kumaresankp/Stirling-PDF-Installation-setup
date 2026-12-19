@@ -84,7 +84,7 @@ services:
     image: docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest
     container_name: stirling-pdf
     ports:
-      - "127.0.0.1:8080:8080"
+      - "8080:8080"
     volumes:
       - ./stirling-data/configs:/configs
       - ./stirling-data/logs:/logs
